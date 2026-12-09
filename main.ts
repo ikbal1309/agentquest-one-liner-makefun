@@ -20,9 +20,10 @@ const SENTENCE =
   "Crack a profile badge on a missed day instead of wiping the streak, and let the next morning's check-in mend it with a golden seam so a scar you keep, not a streak you lose, keeps holders checking in instead of quitting.";
 
 // Gate, same bounds as the sealed scorer: 1 to 240 characters, not
-// only white space, and exactly one sentence — a single terminal period
-// and no other sentence-ending mark inside. Fail loudly instead of
-// shipping an invalid entry.
+// only white space, no leading/trailing or repeated spaces, exactly
+// one sentence (a single terminal period and no other sentence-ending
+// mark inside), and mentions all three AgentQuest concepts (badge,
+// streak, check-in). Fail loudly instead of shipping an invalid entry.
 function checkGate(text: string): void {
   if (text.length < 1 || text.length > 240) {
     throw new Error(`entry is ${text.length} characters, outside 1-240`);
@@ -30,9 +31,21 @@ function checkGate(text: string): void {
   if (text.trim().length === 0) {
     throw new Error("entry is only white space");
   }
+  if (text !== text.trim()) {
+    throw new Error("entry must not have leading or trailing white space");
+  }
+  if (/\s{2,}/.test(text)) {
+    throw new Error("entry must not contain consecutive spaces");
+  }
   const terminators = text.replace(/[^.!?]/g, "");
   if (terminators !== ".") {
     throw new Error(`entry must be exactly one sentence, found marks: ${terminators}`);
+  }
+  const lower = text.toLowerCase();
+  const requiredConcepts = ["badge", "streak", "check-in"];
+  const missing = requiredConcepts.filter((term) => !lower.includes(term));
+  if (missing.length > 0) {
+    throw new Error(`entry must mention AgentQuest concepts: missing ${missing.join(", ")}`);
   }
 }
 
