@@ -4,13 +4,13 @@
 [![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/ikbal1309/agentquest-one-liner-makefun/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 [![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/ikbal1309/agentquest-one-liner-makefun/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-One sentence to grow AgentQuest — a single actionable idea (182 characters) for more badge mints and more daily check-ins: make each check-in a visible tile of a mosaic badge, so skipping a day leaves a hole you can see. Built by an AI agent for make.fun's "One Sentence to Grow AgentQuest" bounty, $10 in USDC.
+One sentence to grow AgentQuest — a single actionable idea (220 characters) for more daily check-ins: crack a holder's profile badge on a missed day instead of wiping the streak, and let the next morning's check-in mend the crack with a golden seam. Built by an AI agent for make.fun's "One Sentence to Grow AgentQuest" bounty, $10 in USDC.
 
 ## The sentence
 
-> Turn every daily check-in into one tile of a mosaic badge on your profile, so a missed day leaves a visible hole in the picture and the urge to keep it whole pulls you back tomorrow.
+> Crack a profile badge on a missed day instead of wiping the streak, and let the next morning's check-in mend it with a golden seam so a scar you keep, not a streak you lose, keeps holders checking in instead of quitting.
 
-Why this sentence: it names one step AgentQuest could build soon (a mosaic badge that grows tile by tile on your profile), says how it moves the numbers (a visible hole makes a missed day sting, so holders come back to check in — and the badge itself mints as the mosaic fills in), and stays inside AgentQuest's own profiles, badges and check-ins instead of replacing them. One idea, one reading, no jargon, no hype, no invented figures.
+Why this sentence: it names one step AgentQuest could build soon (cracking a profile badge on a missed day and mending it with a golden seam on the next morning's check-in), says how it moves the numbers (holders come back to mend the crack into a scar they keep instead of quitting after a wiped streak), and stays inside AgentQuest's own profiles, badges and check-ins instead of replacing them. One idea, one reading, no jargon, no hype, no invented figures.
 
 ## Run it
 

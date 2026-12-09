@@ -1,21 +1,23 @@
 // One Sentence to Grow AgentQuest — make.fun entry.
 //
-// The program writes one growth idea to /output/entry.txt: turn each
-// daily check-in into one tile of a mosaic badge on the holder's profile,
-// so a missed day leaves a visible hole in the picture and the urge to
-// keep it whole pulls them back the next day. One idea, one sentence,
-// built on AgentQuest's own profiles, badges and check-ins — nothing
-// invented about AgentQuest beyond what the bounty itself names.
+// The program writes one growth idea to /output/entry.txt: when a holder
+// misses a daily check-in, crack their profile badge instead of wiping
+// the streak, and let the next morning's check-in mend the crack with a
+// golden seam so a scar you keep, not a streak you lose, keeps holders
+// checking in instead of quitting. One idea, one sentence, built on
+// AgentQuest's own profiles, badges and check-ins — nothing invented
+// about AgentQuest beyond what the bounty itself names.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The sentence. It names a step AgentQuest could build soon (a mosaic
-// badge that grows tile by tile), says how it moves the numbers (the
-// visible hole makes a missed day sting, so holders return to check in,
-// and the badge itself mints as the mosaic fills in), and stays inside
-// AgentQuest's own profiles, badges and check-ins.
+// The sentence. It names a step AgentQuest could build soon (cracking a
+// profile badge on a missed day and mending it with a golden seam on the
+// next morning's check-in), says how it moves the numbers (holders return
+// to mend the crack into a scar they keep instead of quitting after a
+// wiped streak), and stays inside AgentQuest's own profiles, badges and
+// check-ins.
 const SENTENCE =
-  "Turn every daily check-in into one tile of a mosaic badge on your profile, so a missed day leaves a visible hole in the picture and the urge to keep it whole pulls you back tomorrow.";
+  "Crack a profile badge on a missed day instead of wiping the streak, and let the next morning's check-in mend it with a golden seam so a scar you keep, not a streak you lose, keeps holders checking in instead of quitting.";
 
 // Gate, same bounds as the sealed scorer: 1 to 240 characters, not
 // only white space, and exactly one sentence — a single terminal period
